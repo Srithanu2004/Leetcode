@@ -1,0 +1,11 @@
+nums = list(map(int, input().split()))
+
+result = []
+total = 0
+
+for i in range(len(nums)):
+    total = total + nums[i]
+    result.append(total)
+
+for x in result:
+    print(x, end=" ")
